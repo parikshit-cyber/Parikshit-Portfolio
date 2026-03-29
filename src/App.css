@@ -1,0 +1,50 @@
+/**
+ * App.css — Global Application Styles
+ *
+ * Lightweight overrides that complement the design system defined in index.css.
+ * Handles smooth scrolling, text selection, focus rings, and utility helpers.
+ */
+
+/* ─── Layout ───────────────────────────────────────────── */
+.App {
+  min-height: 100vh;
+}
+
+/* ─── Smooth Scrolling ─────────────────────────────────── */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ─── Custom Text Selection ────────────────────────────── */
+::selection {
+  background: #00FFD1;
+  color: #000000;
+}
+
+/* ─── Accessible Focus Ring ────────────────────────────── */
+*:focus-visible {
+  outline: 2px solid #00FFD1;
+  outline-offset: 2px;
+}
+
+/* ─── Smooth Transitions for Interactive Elements ──────── */
+button, a, input, textarea {
+  transition:
+    color 0.3s ease,
+    background-color 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* ─── Scrollbar Hiding Utility ─────────────────────────── */
+
+/* Chrome, Safari, Opera */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* IE, Edge, Firefox */
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
